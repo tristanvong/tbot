@@ -17,7 +17,7 @@ repositories {
 
 dependencies {
     implementation("net.dv8tion:JDA:6.3.1")
-    implementation("ch.qos.logback:logback-classic:1.5.32")
+    implementation("ch.qos.logback:logback-classic:1.5.34")
 
     testImplementation(platform("org.junit:junit-bom:5.10.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
